@@ -91,10 +91,6 @@ My personal developer portfolio showcasing my skills, projects, and professional
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sage235&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sage235&theme=tokyonight&hide_border=true" />
-</p>
-
 ---
 
 ## 🌐 Let's Connect
